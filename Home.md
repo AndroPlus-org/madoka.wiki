@@ -1,4 +1,4 @@
-# madoka
+# madoka-homura
 
 - 主にカスタムROMのビルド実行用スクリプトです。  
 - 優秀なマネージャーのつもりですが、セットアップまではしてくれません。  
@@ -7,7 +7,7 @@
 
 ## ライセンス
 
-**madoka** は The MIT License で提供されます。
+**madoka-homura** は The MIT License で提供されます。
 
 ## 作者
 
